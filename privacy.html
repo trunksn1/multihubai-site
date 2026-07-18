@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090812">
+  <meta name="description" content="Privacy Policy for MultiHubAI, the unofficial Android client published by JeneScript.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://trunksn1.github.io/multihubai-site/privacy.html">
+  <link rel="icon" href="assets/multihub-icon-192.png">
+  <link rel="stylesheet" href="styles.css?v=20260718">
+  <script src="script.js?v=20260718" defer></script>
+  <title>Privacy Policy — MultiHubAI</title>
+</head>
+<body class="subpage">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="MultiHubAI home">
+      <img src="assets/multihub-icon.webp" alt="" width="44" height="44">
+      <span><strong>MultiHubAI</strong><small>by JeneScript</small></span>
+    </a>
+    <button class="menu-button" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false" data-menu-button><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation" data-nav>
+      <a href="index.html">Home</a>
+      <a href="terms.html">Terms</a>
+      <a href="support.html">Support</a>
+      <a href="report.html">Report content</a>
+      <a class="nav-cta" href="mailto:multihubai.support@gmail.com?subject=MultiHubAI%20privacy%20question">Privacy contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <header class="page-hero">
+      <p class="section-index">Policy / Privacy</p>
+      <h1>Privacy,<br>without the fog.</h1>
+      <p>This policy explains what MultiHubAI stores, what it sends to Civitai, what JeneScript receives, and how you can remove your data.</p>
+      <div class="page-meta"><span>Effective: 18 July 2026</span><span>Publisher: JeneScript</span><span>Contact: multihubai.support@gmail.com</span></div>
+    </header>
+
+    <div class="page-layout">
+      <aside class="page-toc">
+        <strong>On this page</strong>
+        <nav aria-label="Privacy Policy sections">
+          <a href="#overview">Overview</a>
+          <a href="#editions">App editions</a>
+          <a href="#device-data">On-device data</a>
+          <a href="#civitai-data">Data sent to Civitai</a>
+          <a href="#api-key">Optional API key</a>
+          <a href="#permissions">Permissions</a>
+          <a href="#sharing">Sharing and sale</a>
+          <a href="#retention">Retention and deletion</a>
+          <a href="#website">This website</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </aside>
+
+      <article class="policy-content">
+        <section id="overview">
+          <h2>1. Overview</h2>
+          <p>MultiHubAI is an independent, unofficial Android client for building user-configured feeds from Civitai. It is published by <strong>JeneScript</strong>. JeneScript does not operate a MultiHubAI account, analytics, advertising, profiling, or data-collection server.</p>
+          <p>Most app data stays in private storage on your Android device. To provide feeds and other features, the app sends HTTPS requests directly from your device to Civitai and Civitai-hosted media services. JeneScript does not receive a copy of those requests.</p>
+          <div class="callout">
+            <strong>The short version</strong>
+            <p>Your device communicates directly with Civitai. MultiHubAI adds local organization and controls; it does not place a JeneScript server between you and Civitai.</p>
+          </div>
+        </section>
+
+        <section id="editions">
+          <h2>2. App editions covered</h2>
+          <p>This policy covers the current developer preview and the separately packaged editions planned for release. The installed app’s About screen and publication channel will identify the edition you use.</p>
+          <table class="policy-table">
+            <thead><tr><th>Edition</th><th>Planned privacy-relevant capabilities</th></tr></thead>
+            <tbody>
+              <tr><td>Google Play</td><td>Anonymous, read-only requests to civitai.com, with a fixed PG/PG-13 ceiling and no Civitai API-key or account features.</td></tr>
+              <tr><td>Full direct APK</td><td>Public feeds plus optional Civitai API-key features, account-derived hubs, notifications, and user-initiated Civitai account actions.</td></tr>
+            </tbody>
+          </table>
+          <p>Plans may change before release. This policy will be updated before a changed edition is made available.</p>
+        </section>
+
+        <section id="device-data">
+          <h2>3. Data stored on your device</h2>
+          <p>Depending on the edition and features you use, MultiHubAI may store the following in its private app storage:</p>
+          <ul>
+            <li>Hub names, sources, aliases, selected model versions, enabled states, and resolved source identifiers.</li>
+            <li>Feed sorting, time period, media, aspect ratio, density, video, grouping, and browsing preferences.</li>
+            <li>Viewed-image identifiers and last-visit timestamps.</li>
+            <li>Global and per-hub hidden creators, models, and collections.</li>
+            <li>Interface state and whether optional onboarding or suggestions were dismissed.</li>
+            <li>For editions that support it, local reaction-history state separated per Civitai API key without storing the key inside that history.</li>
+          </ul>
+          <p>This locally stored configuration is not sent to JeneScript. Android application backup is disabled, so MultiHubAI’s private app data is not included in ordinary Android cloud backup.</p>
+        </section>
+
+        <section id="civitai-data">
+          <h2>4. Data sent directly to Civitai</h2>
+          <p>MultiHubAI sends requests to Civitai only to provide features you request. Those requests can include:</p>
+          <ul>
+            <li>Creator names; model, version, collection, image, post, notification, comment, or thread identifiers.</li>
+            <li>Feed order, time period, media, pagination, and allowed content-level parameters.</li>
+            <li>Requests for public images, metadata, comments, avatars, model details, collections, and other media.</li>
+            <li>In an edition that supports account features, requests for followed creators, liked models, followed collections, notifications, and related images.</li>
+            <li>A reaction, comment, reply, notification read-state change, or collection selection only when you explicitly perform that action.</li>
+            <li>An optional Civitai API key in an HTTPS authorization header when an authenticated capability is used.</li>
+          </ul>
+          <p>Civitai and its media services necessarily receive ordinary network information such as your IP address, request headers, and request timing. Their handling of data is governed by their own terms and privacy practices. JeneScript does not control Civitai and does not receive this network information.</p>
+          <h3>Android shares and browser tabs</h3>
+          <p>When you explicitly share text from another Android app, MultiHubAI checks it for a supported HTTPS Civitai URL and shows a review screen before adding a source. Unrelated text is not added to a hub or sent to JeneScript.</p>
+          <p>The Browse feature opens Civitai in an Android Custom Tab. Activity in that tab is handled by Civitai and your selected browser. MultiHubAI receives a page URL only when you use its explicit add-current-page action.</p>
+        </section>
+
+        <section id="api-key">
+          <h2>5. Optional Civitai API key</h2>
+          <p>The planned Google Play edition does not include API-key features. An edition that supports authenticated Civitai capabilities may let you enter a limited, revocable Civitai API key.</p>
+          <p>In the installed Android app, an entered key is encrypted with AES-256-GCM using a non-exportable key generated by Android Keystore. It is stored separately from hubs and settings and is excluded from hub exports, app packages, repository commits, and intentional logs. The key remains available until you choose <strong>Remove API key</strong>, clear app storage, or uninstall the app.</p>
+          <p>No device can protect a secret from a rooted, actively compromised, or maliciously instrumented operating system. Use only the Civitai scopes needed for the features you want, and revoke the key through Civitai if you believe it was exposed.</p>
+        </section>
+
+        <section id="permissions">
+          <h2>6. Android permissions</h2>
+          <p>The current app requests only Android’s <strong>INTERNET</strong> permission, which is necessary to retrieve Civitai API data and media. It does not request contacts, location, camera, microphone, phone, SMS, broad storage, or general browser-history access.</p>
+          <p>When you export a hub, Android’s system document picker lets you choose a destination without giving MultiHubAI broad access to your files. Exported data leaves the app only after your explicit action.</p>
+        </section>
+
+        <section id="sharing">
+          <h2>7. Data sharing, advertising, and sale</h2>
+          <p>JeneScript does not sell, rent, broker, advertise against, or profile MultiHubAI app data. The app contains no advertising or analytics SDK. JeneScript does not receive your hubs, viewing history, hidden lists, Civitai API key, Civitai account activity, or feed requests.</p>
+          <p>Data sent to Civitai as described above is a direct interaction with a third-party service required for user-facing functionality. A user-initiated export goes only to the destination you choose through Android.</p>
+        </section>
+
+        <section id="retention">
+          <h2>8. Retention and deletion</h2>
+          <p>Local app data remains until you change or clear it, clear MultiHubAI’s app storage in Android settings, or uninstall the app. Viewed history can be cleared inside MultiHubAI. The <strong>Remove API key</strong> control deletes both the current session copy and encrypted device record.</p>
+          <p>MultiHubAI does not create a JeneScript account, so JeneScript has no app-account record to delete. Clearing MultiHubAI data cannot reverse reactions, comments, notification read-state changes, or collection changes already submitted to Civitai. Manage those through your Civitai account or contact Civitai.</p>
+          <p>Support emails you voluntarily send to JeneScript remain in the support mailbox as long as reasonably needed to answer, troubleshoot, prevent abuse, or keep necessary correspondence. You may request deletion of your support conversation, subject to any retention required for security, legal, or abuse-prevention purposes.</p>
+        </section>
+
+        <section id="website">
+          <h2>9. This website</h2>
+          <p>This is a static GitHub Pages website. JeneScript has not added analytics, advertising, tracking pixels, cookies, account registration, or a web form. If you click an email link, your email provider processes the message you choose to send.</p>
+          <p>GitHub states that it logs visitors’ IP addresses for security when GitHub Pages sites are visited. GitHub’s handling of that information is governed by the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="external">GitHub General Privacy Statement</a>.</p>
+        </section>
+
+        <section id="contact">
+          <h2>10. Contact and changes</h2>
+          <p>Questions, privacy requests, and concerns about this policy can be sent to:</p>
+          <div class="contact-panel">
+            <div><h3>JeneScript privacy contact</h3><p>Reference “MultiHubAI privacy” in the subject. Never email a Civitai API key.</p></div>
+            <a class="button primary" href="mailto:multihubai.support@gmail.com?subject=MultiHubAI%20privacy">Email privacy support</a>
+          </div>
+          <p>Material changes will update the effective date above and will be reflected in the app or release notes when appropriate. This policy will be reviewed against the actual release artifact before any public release.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><img src="assets/multihub-icon.webp" alt="" width="48" height="48"><div><strong>MultiHubAI</strong><span>An independent Android experience by JeneScript.</span></div></div>
+    <nav aria-label="Policy links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="report.html">Report content</a><a href="security.html">Security</a></nav>
+    <p>Not affiliated with or endorsed by Civitai. © <span data-year>2026</span> JeneScript.</p>
+  </footer>
+</body>
+</html>

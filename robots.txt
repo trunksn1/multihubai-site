@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trunksn1.github.io/multihubai-site/sitemap.xml

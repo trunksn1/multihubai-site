@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090812">
+  <meta name="description" content="Security reporting guidance for MultiHubAI by JeneScript.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://trunksn1.github.io/multihubai-site/security.html">
+  <link rel="icon" href="assets/multihub-icon-192.png">
+  <link rel="stylesheet" href="styles.css?v=20260718">
+  <script src="script.js?v=20260718" defer></script>
+  <title>Security — MultiHubAI</title>
+</head>
+<body class="subpage">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="MultiHubAI home"><img src="assets/multihub-icon.webp" alt="" width="44" height="44"><span><strong>MultiHubAI</strong><small>by JeneScript</small></span></a>
+    <button class="menu-button" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false" data-menu-button><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation" data-nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a class="nav-cta" href="mailto:multihubai.support@gmail.com?subject=Private%20MultiHubAI%20security%20report">Report privately</a></nav>
+  </header>
+
+  <main id="main">
+    <header class="page-hero">
+      <p class="section-index">Trust / Security</p>
+      <h1>Report quietly.<br>Fix responsibly.</h1>
+      <p>Private reporting guidance for vulnerabilities affecting MultiHubAI, its release process, or the safety of app users.</p>
+      <div class="page-meta"><span>Current support: developer preview</span><span>Do not disclose secrets</span></div>
+    </header>
+
+    <div class="page-layout">
+      <aside class="page-toc">
+        <strong>Security guidance</strong>
+        <nav aria-label="Security sections">
+          <a href="#reporting">Private reporting</a>
+          <a href="#include">Useful details</a>
+          <a href="#avoid">Do not include</a>
+          <a href="#model">Security model</a>
+          <a href="#research">Research boundaries</a>
+          <a href="#releases">Release verification</a>
+        </nav>
+      </aside>
+
+      <article class="policy-content">
+        <section id="reporting">
+          <h2>1. Report a vulnerability privately</h2>
+          <p>Email JeneScript with the subject <strong>Private MultiHubAI security report</strong>. Do not post exploit details in the public website repository, Discord, social media, or a public issue.</p>
+          <div class="contact-panel">
+            <div><h3>Private security contact</h3><p>Send the minimum information needed to reproduce the issue. Remove every credential and unrelated personal detail.</p></div>
+            <a class="button primary" href="mailto:multihubai.support@gmail.com?subject=Private%20MultiHubAI%20security%20report">Compose private report</a>
+          </div>
+          <p>Acknowledgement and remediation times depend on severity and pre-release workload. Please allow a reasonable opportunity to investigate and prepare a fix before public disclosure.</p>
+        </section>
+
+        <section id="include">
+          <h2>2. What makes a report useful</h2>
+          <ul>
+            <li>Affected MultiHubAI version, edition, package identifier, and installation source.</li>
+            <li>Android version, device model, and Android System WebView version.</li>
+            <li>Clear reproduction steps and the security impact.</li>
+            <li>Whether the issue requires a specific Civitai permission scope or feature.</li>
+            <li>A minimal proof of concept using test data you are authorized to use.</li>
+            <li>A suggested mitigation, if you have one.</li>
+          </ul>
+        </section>
+
+        <section id="avoid">
+          <h2>3. Never include</h2>
+          <ul>
+            <li>A real Civitai API key, authorization header, session cookie, password, or recovery code.</li>
+            <li>Release signing keys, Play upload keys, keystore files, passwords, or service-account credentials.</li>
+            <li>Another person’s account information, private collection, messages, app storage, or device data.</li>
+            <li>Illegal content, exploit payloads that attack third parties, or unnecessary production data.</li>
+          </ul>
+          <p>Revoke a Civitai key immediately if a report or screenshot may have exposed it.</p>
+        </section>
+
+        <section id="model">
+          <h2>4. Current security model</h2>
+          <ul>
+            <li>Application JavaScript and styles are packaged with the Android app; MultiHubAI does not download executable app code.</li>
+            <li>Cleartext Android network traffic and Android application backup are disabled.</li>
+            <li>The current Android app requests only the <strong>INTERNET</strong> permission.</li>
+            <li>An optional API key is encrypted with AES-256-GCM using a non-exportable Android Keystore key.</li>
+            <li>Incoming Android shares and supported URLs are validated and bounded before use.</li>
+            <li>Account-changing Civitai requests require an explicit user action and are not automatically retried.</li>
+          </ul>
+          <p>A rooted or actively compromised device, a compromised Civitai account, and Civitai’s own infrastructure remain outside MultiHubAI’s protection boundary.</p>
+        </section>
+
+        <section id="research">
+          <h2>5. Responsible research boundaries</h2>
+          <p>Do not disrupt services, degrade availability, access data you do not own, test against other users, deceive users, evade Civitai controls, or retain information obtained unintentionally. Stop testing and report privately if you encounter personal data, credentials, or evidence of real-world harm.</p>
+          <p>Testing MultiHubAI does not authorize testing Civitai, GitHub, Google Play, Android, or another third-party service.</p>
+        </section>
+
+        <section id="releases">
+          <h2>6. Release and installation safety</h2>
+          <p>MultiHubAI currently has no public release. When a signed release becomes available, this website will identify its official channel, package identifier, signing-certificate fingerprint, and verification method.</p>
+          <p>Do not install a debug build or an APK reposted through chat, a file mirror, or an unrelated website. Android signing prevents an update signed by a different key from replacing an authentic installed build, but the first installation must still come from a trusted source.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><img src="assets/multihub-icon.webp" alt="" width="48" height="48"><div><strong>MultiHubAI</strong><span>An independent Android experience by JeneScript.</span></div></div>
+    <nav aria-label="Policy links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="report.html">Report content</a><a href="security.html">Security</a></nav>
+    <p>Not affiliated with or endorsed by Civitai. © <span data-year>2026</span> JeneScript.</p>
+  </footer>
+</body>
+</html>

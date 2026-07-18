@@ -1,0 +1,10 @@
+/* TEAM */
+Publisher: JeneScript
+Product: MultiHubAI
+Contact: multihubai.support@gmail.com
+
+/* SITE */
+Language: English
+Standards: HTML, CSS, JavaScript
+Hosting: GitHub Pages
+Privacy: No analytics, ads, cookies, or tracking scripts

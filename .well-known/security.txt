@@ -1,0 +1,5 @@
+Contact: mailto:multihubai.support@gmail.com
+Expires: 2027-07-18T23:59:59Z
+Preferred-Languages: en
+Canonical: https://trunksn1.github.io/multihubai-site/.well-known/security.txt
+Policy: https://trunksn1.github.io/multihubai-site/security.html
