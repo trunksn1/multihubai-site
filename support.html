@@ -74,6 +74,12 @@
               <p>Review responsible use, third-party boundaries, and prohibited behavior before using account features.</p>
               <a href="terms.html">Open Terms of Use →</a>
             </article>
+            <article class="support-card">
+              <span>05 / Account deletion</span>
+              <h2>Disconnect or delete</h2>
+              <p>Remove the local OAuth session, revoke MultiHubAI on Civitai, or request deletion of the connected Civitai account.</p>
+              <a href="account-deletion.html">Open deletion instructions &rarr;</a>
+            </article>
           </div>
         </section>
 
@@ -95,9 +101,9 @@
           <ol>
             <li>Confirm the device has a working internet connection and that Civitai itself is reachable.</li>
             <li>Refresh the hub once. Avoid repeated retries if Civitai is rate-limiting requests.</li>
-            <li>For authenticated features, verify that the Civitai key is active and has only the required scopes.</li>
+            <li>For authenticated features, sign out and sign in again if the Civitai OAuth session has expired. If using the fallback, verify that the API key is active and has only the required scopes.</li>
             <li>If safe to do so, reproduce with an anonymous public hub to separate account issues from general feed issues.</li>
-            <li>Use <strong>Remove API key</strong> and revoke the key through Civitai immediately if you suspect exposure.</li>
+            <li>Use <strong>Sign out</strong> or <strong>Remove API key</strong>, then revoke the connected app or key through Civitai immediately if you suspect exposure.</li>
           </ol>
         </section>
 

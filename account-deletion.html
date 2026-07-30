@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090812">
+  <meta name="description" content="How to disconnect MultiHubAI, delete its local data, and delete or manage the connected Civitai account.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://trunksn1.github.io/multihubai-site/account-deletion.html">
+  <link rel="icon" href="assets/multihub-icon-192.png">
+  <link rel="stylesheet" href="styles.css?v=20260718">
+  <script src="script.js?v=20260718" defer></script>
+  <title>Account and data deletion &mdash; MultiHubAI</title>
+</head>
+<body class="subpage">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="MultiHubAI home"><img src="assets/multihub-icon.webp" alt="" width="44" height="44"><span><strong>MultiHubAI</strong><small>by JeneScript</small></span></a>
+    <button class="menu-button" type="button" aria-label="Open navigation" aria-controls="site-nav" aria-expanded="false" data-menu-button><span></span><span></span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation" data-nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="terms.html">Terms</a><a class="nav-cta" href="mailto:multihubai.support@gmail.com?subject=MultiHubAI%20account%20deletion">Deletion help</a></nav>
+  </header>
+
+  <main id="main">
+    <header class="page-hero">
+      <p class="section-index">Privacy / Account deletion</p>
+      <h1>Disconnect clearly.<br>Delete completely.</h1>
+      <p>Use these steps to remove MultiHubAI data from your device, revoke its Civitai authorization, or delete the underlying Civitai account.</p>
+      <div class="page-meta"><span>Effective: 31 July 2026</span><span>App: MultiHubAI</span><span>Publisher: JeneScript</span></div>
+    </header>
+
+    <div class="page-layout">
+      <aside class="page-toc">
+        <strong>Deletion choices</strong>
+        <nav aria-label="Account and data deletion sections">
+          <a href="#relationship">Which account?</a>
+          <a href="#local-session">Delete the local session</a>
+          <a href="#revoke">Revoke authorization</a>
+          <a href="#delete-civitai">Delete the Civitai account</a>
+          <a href="#retained">What may remain</a>
+          <a href="#help">Get help</a>
+        </nav>
+      </aside>
+
+      <article class="policy-content">
+        <section id="relationship">
+          <h2>1. MultiHubAI does not create a separate account</h2>
+          <p>MultiHubAI is an independent Android client published by JeneScript. It does not operate a MultiHubAI account server. Optional sign-in connects an existing or newly created <strong>Civitai account</strong> directly to the app through Civitai OAuth.</p>
+          <div class="callout"><strong>Choose the result you want</strong><p>Signing out removes the connection from this device. Revoking authorization prevents the saved grant from being used again. Deleting the Civitai account is a separate action controlled by Civitai.</p></div>
+        </section>
+
+        <section id="local-session">
+          <h2>2. Delete MultiHubAI's local session and app data</h2>
+          <ol>
+            <li>Open MultiHubAI and go to <strong>Settings &rarr; Connect your Civitai account</strong>.</li>
+            <li>Choose <strong>Sign out</strong>. This deletes the encrypted OAuth access token, refresh token, and connected-profile record stored by MultiHubAI on that device.</li>
+            <li>If you used the fallback key, choose <strong>Remove API key</strong>.</li>
+            <li>To delete all remaining local hubs, preferences, viewed history, and hidden lists, clear MultiHubAI storage in Android Settings or uninstall the app.</li>
+          </ol>
+          <p>Android application backup is disabled for MultiHubAI, so its private app data is not included in ordinary Android cloud backup.</p>
+        </section>
+
+        <section id="revoke">
+          <h2>3. Revoke MultiHubAI's Civitai authorization</h2>
+          <p>Local sign-out does not by itself remove Civitai's server-side authorization record. Sign in to Civitai, open account settings, find the connected OAuth applications or tokens section, and revoke MultiHubAI.</p>
+          <p><a class="button primary" href="https://civitai.com/user/account" rel="external">Open Civitai account settings</a></p>
+          <p>If the account-settings layout has changed, contact Civitai support and ask to revoke the OAuth grant issued to MultiHubAI.</p>
+        </section>
+
+        <section id="delete-civitai">
+          <h2>4. Delete the underlying Civitai account</h2>
+          <p>Because the connected account is operated by Civitai rather than JeneScript, Civitai must process its deletion. Open Civitai account settings, use the account-deletion control offered there, and complete any identity confirmation Civitai requires.</p>
+          <p><a class="button primary" href="https://civitai.com/user/account" rel="external">Request deletion on Civitai</a></p>
+          <p>If no deletion control is visible, use Civitai's current support or privacy-contact process. JeneScript cannot authenticate you to Civitai or delete Civitai-hosted account records on your behalf.</p>
+        </section>
+
+        <section id="retained">
+          <h2>5. Data and actions that may remain</h2>
+          <p>Deleting local MultiHubAI data cannot reverse reactions, comments, replies, notification read-state changes, or collection changes already sent to Civitai. Manage those on Civitai before deleting the account if you want to review them.</p>
+          <p>Civitai may retain limited records where required for security, fraud prevention, legal compliance, or enforcement. Civitai's current privacy policy governs that retention. Support emails voluntarily sent to JeneScript can be deleted on request, subject to necessary security, legal, and abuse-prevention retention.</p>
+        </section>
+
+        <section id="help">
+          <h2>6. Get deletion help</h2>
+          <p>For help removing MultiHubAI data from an Android device, contact JeneScript. For deletion of the Civitai account or Civitai-hosted content, contact Civitai.</p>
+          <div class="contact-panel"><div><h3>JeneScript privacy contact</h3><p>Reference &ldquo;MultiHubAI account deletion&rdquo; and never include a password, OAuth token, API key, or recovery code.</p></div><a class="button primary" href="mailto:multihubai.support@gmail.com?subject=MultiHubAI%20account%20deletion">Email deletion support</a></div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><img src="assets/multihub-icon.webp" alt="" width="48" height="48"><div><strong>MultiHubAI</strong><span>An independent Android experience by JeneScript.</span></div></div>
+    <nav aria-label="Policy links"><a href="privacy.html">Privacy</a><a href="account-deletion.html">Delete account/data</a><a href="terms.html">Terms</a><a href="support.html">Support</a><a href="security.html">Security</a></nav>
+    <p>Not affiliated with or endorsed by Civitai. &copy; <span data-year>2026</span> JeneScript.</p>
+  </footer>
+</body>
+</html>

@@ -34,7 +34,7 @@
       <p class="section-index">Policy / Privacy</p>
       <h1>Privacy,<br>without the fog.</h1>
       <p>This policy explains what MultiHubAI stores, what it sends to Civitai, what JeneScript receives, and how you can remove your data.</p>
-      <div class="page-meta"><span>Effective: 18 July 2026</span><span>Publisher: JeneScript</span><span>Contact: multihubai.support@gmail.com</span></div>
+      <div class="page-meta"><span>Effective: 31 July 2026</span><span>Publisher: JeneScript</span><span>Contact: multihubai.support@gmail.com</span></div>
     </header>
 
     <div class="page-layout">
@@ -45,7 +45,7 @@
           <a href="#editions">App editions</a>
           <a href="#device-data">On-device data</a>
           <a href="#civitai-data">Data sent to Civitai</a>
-          <a href="#api-key">Optional API key</a>
+          <a href="#account">Civitai account connection</a>
           <a href="#permissions">Permissions</a>
           <a href="#sharing">Sharing and sale</a>
           <a href="#retention">Retention and deletion</a>
@@ -71,8 +71,8 @@
           <table class="policy-table">
             <thead><tr><th>Edition</th><th>Planned privacy-relevant capabilities</th></tr></thead>
             <tbody>
-              <tr><td>Google Play</td><td>Public requests to civitai.com plus an optional limited Civitai API key for user-triggered reactions and adding an image to a selected collection. The fixed PG/PG-13 ceiling does not change when a key is present.</td></tr>
-              <tr><td>Full direct APK</td><td>Public feeds plus optional Civitai API-key features, account-derived hubs, notifications, and user-initiated Civitai account actions.</td></tr>
+              <tr><td>Google Play</td><td>Public requests to civitai.com plus optional Civitai OAuth sign-in for account hubs, richer details, notifications, reactions, comments, replies, and collection actions. A limited API key remains available as a fallback. The fixed PG/PG-13 ceiling does not change after authentication.</td></tr>
+              <tr><td>Full direct APK</td><td>Public feeds plus optional Civitai OAuth sign-in or API-key fallback for account-derived hubs, notifications, richer details, and explicit Civitai account actions.</td></tr>
             </tbody>
           </table>
           <p>Plans may change before release. This policy will be updated before a changed edition is made available.</p>
@@ -87,7 +87,8 @@
             <li>Viewed-image identifiers and last-visit timestamps.</li>
             <li>Global and per-hub hidden creators, models, and collections.</li>
             <li>Interface state and whether optional onboarding or suggestions were dismissed.</li>
-            <li>For editions that support it, local reaction-history state separated per Civitai API key without storing the key inside that history.</li>
+            <li>For a connected Civitai account, the account's numeric ID, username, optional profile-image URL, granted permission bitmask, token expiry, and encrypted OAuth access and refresh tokens.</li>
+            <li>Local reaction-history state separated per Civitai connection without storing an access token or API key inside that history.</li>
           </ul>
           <p>This locally stored configuration is not sent to JeneScript. Android application backup is disabled, so MultiHubAI’s private app data is not included in ordinary Android cloud backup.</p>
         </section>
@@ -101,7 +102,8 @@
             <li>Requests for public images, metadata, comments, avatars, model details, collections, and other media.</li>
             <li>In an edition that supports account features, requests for followed creators, liked models, followed collections, notifications, and related images.</li>
             <li>A reaction, comment, reply, notification read-state change, or collection selection only when you explicitly perform that action.</li>
-            <li>An optional Civitai API key in an HTTPS authorization header when an authenticated capability is used.</li>
+            <li>The current OAuth access token or optional Civitai API key in an HTTPS authorization header when an authenticated capability is used.</li>
+            <li>During OAuth sign-in and token refresh: the public OAuth client ID, exact redirect URI, requested permission bitmask, one-time state and PKCE values, authorization code, and refresh token sent directly to Civitai's authorization service.</li>
           </ul>
           <p>Civitai and its media services necessarily receive ordinary network information such as your IP address, request headers, and request timing. Their handling of data is governed by their own terms and privacy practices. JeneScript does not control Civitai and does not receive this network information.</p>
           <h3>Android shares and browser tabs</h3>
@@ -109,11 +111,12 @@
           <p>The Browse feature opens Civitai in an Android Custom Tab. Activity in that tab is handled by Civitai and your selected browser. MultiHubAI receives a page URL only when you use its explicit add-current-page action.</p>
         </section>
 
-        <section id="api-key">
-          <h2>5. Optional Civitai API key</h2>
-          <p>Both planned editions may let you enter a limited, revocable Civitai API key. In the Google Play edition, it is used only for specifically allowed capabilities such as reactions, retrieving writable collection choices, and adding an image to a collection you select. Supplying a key never changes that edition's civitai.com-only host boundary or fixed PG/PG-13 ceiling. The full direct edition may support additional authenticated capabilities.</p>
-          <p>In the installed Android app, an entered key is encrypted with AES-256-GCM using a non-exportable key generated by Android Keystore. It is stored separately from hubs and settings and is excluded from hub exports, app packages, repository commits, and intentional logs. The key remains available until you choose <strong>Remove API key</strong>, clear app storage, or uninstall the app.</p>
-          <p>No device can protect a secret from a rooted, actively compromised, or maliciously instrumented operating system. Use only the Civitai scopes needed for the features you want, and revoke the key through Civitai if you believe it was exposed.</p>
+        <section id="account">
+          <h2>5. Optional Civitai account connection</h2>
+          <p>Public feeds work without signing in. If you choose <strong>Sign in with Civitai</strong>, MultiHubAI opens Civitai's OAuth authorization screen in an Android Custom Tab. Civitai handles the username, password, browser cookies, and any account-creation step. MultiHubAI receives only the authorization result, the granted permissions, and the limited profile and token data described above.</p>
+          <p>OAuth uses Authorization Code with PKCE S256 and no client secret. Access and refresh tokens are encrypted with AES-256-GCM using a non-exportable key generated by Android Keystore. They remain available until you sign out, clear app storage, or uninstall the app. Access tokens may be refreshed directly with Civitai while the connection remains active.</p>
+          <p>A manually created, limited and revocable Civitai API key remains available as a fallback. An entered key uses the same Android Keystore protection and remains until you choose <strong>Remove API key</strong>, clear app storage, or uninstall the app. Authentication never changes the Google Play edition's civitai.com-only host boundary or fixed PG/PG-13 ceiling.</p>
+          <p>No device can protect a secret from a rooted, actively compromised, or maliciously instrumented operating system. Revoke the connected application or API key through Civitai if you believe it was exposed.</p>
         </section>
 
         <section id="permissions">
@@ -124,14 +127,15 @@
 
         <section id="sharing">
           <h2>7. Data sharing, advertising, and sale</h2>
-          <p>JeneScript does not sell, rent, broker, advertise against, or profile MultiHubAI app data. The app contains no advertising or analytics SDK. JeneScript does not receive your hubs, viewing history, hidden lists, Civitai API key, Civitai account activity, or feed requests.</p>
+          <p>JeneScript does not sell, rent, broker, advertise against, or profile MultiHubAI app data. The app contains no advertising or analytics SDK. JeneScript does not receive your hubs, viewing history, hidden lists, OAuth tokens, Civitai API key, Civitai account activity, or feed requests.</p>
           <p>Data sent to Civitai as described above is a direct interaction with a third-party service required for user-facing functionality. A user-initiated export goes only to the destination you choose through Android.</p>
         </section>
 
         <section id="retention">
           <h2>8. Retention and deletion</h2>
-          <p>Local app data remains until you change or clear it, clear MultiHubAI’s app storage in Android settings, or uninstall the app. Viewed history can be cleared inside MultiHubAI. The <strong>Remove API key</strong> control deletes both the current session copy and encrypted device record.</p>
-          <p>MultiHubAI does not create a JeneScript account, so JeneScript has no app-account record to delete. Clearing MultiHubAI data cannot reverse reactions, comments, notification read-state changes, or collection changes already submitted to Civitai. Manage those through your Civitai account or contact Civitai.</p>
+          <p>Local app data remains until you change or clear it, clear MultiHubAI's app storage in Android settings, or uninstall the app. Viewed history can be cleared inside MultiHubAI. <strong>Sign out</strong> deletes the encrypted OAuth access token, refresh token, and connected-profile record from the device. <strong>Remove API key</strong> deletes both the current session copy and encrypted API-key record.</p>
+          <p>Local sign-out does not revoke Civitai's server-side authorization. You can revoke MultiHubAI, manage account data, or delete the underlying Civitai account through Civitai. MultiHubAI does not create a JeneScript account, so JeneScript has no separate app-account record to delete.</p>
+          <p>For precise steps covering local app data, OAuth revocation, and the underlying Civitai account, use the public <a href="account-deletion.html">MultiHubAI account and data deletion instructions</a>. Clearing MultiHubAI data cannot reverse reactions, comments, notification read-state changes, or collection changes already submitted to Civitai.</p>
           <p>Support emails you voluntarily send to JeneScript remain in the support mailbox as long as reasonably needed to answer, troubleshoot, prevent abuse, or keep necessary correspondence. You may request deletion of your support conversation, subject to any retention required for security, legal, or abuse-prevention purposes.</p>
         </section>
 

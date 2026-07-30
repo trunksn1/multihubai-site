@@ -67,12 +67,12 @@
         <section id="avoid">
           <h2>3. Never include</h2>
           <ul>
-            <li>A real Civitai API key, authorization header, session cookie, password, or recovery code.</li>
+            <li>A real Civitai OAuth access or refresh token, API key, authorization code, authorization header, session cookie, password, or recovery code.</li>
             <li>Release signing keys, Play upload keys, keystore files, passwords, or service-account credentials.</li>
             <li>Another person’s account information, private collection, messages, app storage, or device data.</li>
             <li>Illegal content, exploit payloads that attack third parties, or unnecessary production data.</li>
           </ul>
-          <p>Revoke a Civitai key immediately if a report or screenshot may have exposed it.</p>
+          <p>Revoke the connected OAuth application or Civitai key immediately if a report or screenshot may have exposed it.</p>
         </section>
 
         <section id="model">
@@ -81,7 +81,8 @@
             <li>Application JavaScript and styles are packaged with the Android app; MultiHubAI does not download executable app code.</li>
             <li>Cleartext Android network traffic and Android application backup are disabled.</li>
             <li>The current Android app requests only the <strong>INTERNET</strong> permission.</li>
-            <li>An optional API key is encrypted with AES-256-GCM using a non-exportable Android Keystore key.</li>
+            <li>OAuth uses Authorization Code with PKCE S256 and no client secret; access and refresh tokens are encrypted with AES-256-GCM using a non-exportable Android Keystore key.</li>
+            <li>An optional API-key fallback uses the same Android Keystore protection.</li>
             <li>Incoming Android shares and supported URLs are validated and bounded before use.</li>
             <li>Account-changing Civitai requests require an explicit user action and are not automatically retried.</li>
           </ul>
